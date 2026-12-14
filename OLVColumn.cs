@@ -1440,14 +1440,14 @@ namespace BrightIdeasSoftware
         /// value will be ignored.</remarks>
         [Category("ObjectListView"),
          Description("The tooltip to show when the mouse is hovered over the header of this column"),
-         DefaultValue((String)null),
+         DefaultValue(""),
          Localizable(true)]
-        public String ToolTipText
+        public string ToolTipText
         {
             get { return toolTipText; }
             set { toolTipText = value; }
         }
-        private String toolTipText;
+        private string toolTipText;
 
         /// <summary>
         /// Should this column have a tri-state checkbox?
